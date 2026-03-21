@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:80"
+    environment:
+      APIM_URL: http://apim.pew.local
+      APIM_HOST: apim.pew.local
