@@ -19,13 +19,15 @@ export default defineConfig({
   },
   server: {
     proxy: {
+      // Set DEV_APIM_URL in a local .env file or shell to point at your Gravitee instance.
+      // Example: DEV_APIM_URL=https://apim.example.com
       '/portal': {
-        target: 'https://apim.pew.local',
+        target: process.env['DEV_APIM_URL'] ?? 'https://apim.example.com',
         changeOrigin: true,
         secure: false,
       },
       '/management': {
-        target: 'https://apim.pew.local',
+        target: process.env['DEV_APIM_URL'] ?? 'https://apim.example.com',
         changeOrigin: true,
         secure: false,
       },
