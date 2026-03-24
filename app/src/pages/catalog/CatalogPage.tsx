@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Grid } from '@mui/material'
+import { Grid2 as Grid } from '@mui/material'
 import { apiService } from '@services'
 import { useObservable } from '@hooks'
 import { ApiCard } from './components/ApiCard.tsx'
