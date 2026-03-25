@@ -1,8 +1,8 @@
 services:
   app:
-    build: .
+    build: ./app
     ports:
       - "3000:80"
     environment:
-      APIM_URL: http://apim.example.com
-      APIM_HOST: apim.example.com
+      APIM_URL: ${APIM_URL:-http://apim.example.com}
+      APIM_HOST: ${APIM_HOST:-apim.example.com}

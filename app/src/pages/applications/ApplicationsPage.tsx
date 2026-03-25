@@ -1,4 +1,4 @@
-import { Grid } from '@mui/material'
+import { Grid2 as Grid } from '@mui/material'
 import { useApplications } from '@hooks'
 import { ApplicationCard } from './components/ApplicationCard.tsx'
 import { PageHeader } from '@components/shared/PageHeader.tsx'

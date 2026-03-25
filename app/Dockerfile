@@ -2,10 +2,10 @@ FROM node:22-alpine AS build
 
 WORKDIR /app
 
-COPY app/package*.json ./
+COPY package*.json ./
 RUN npm ci
 
-COPY app/ .
+COPY . .
 
 RUN npm run build
 
